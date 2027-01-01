@@ -1,33 +1,222 @@
 <!doctype html>
-<html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Estudios HYS · Apps y juegos</title>
-<meta name="description" content="Descubre las aplicaciones y los videojuegos de Estudios HYS. Entrena con En Marcha o juega a Splat Dimension.">
-<link rel="icon" href="logo-e.png">
-<style>
-*{box-sizing:border-box}body{margin:0;background:#111214;color:#fffaf0;font:1rem/1.5 system-ui,sans-serif}
-body> *{width:min(90%,1120px);margin:auto}header,footer,nav,header a,span{display:flex;align-items:center;gap:1em}
-header,footer{justify-content:space-between;padding:1.35rem 0;flex-wrap:wrap;border-bottom:1px solid #ffffff24}
-header a{gap:.65em;font-weight:700}header img{width:42px;border-radius:12px}
-a{color:inherit;text-decoration:none}a:focus-visible{outline:4px solid #ffce64;outline-offset:5px}
-nav a:hover,footer a:hover{text-decoration:underline}
-h1,h2{letter-spacing:-.06em;line-height:1.01;margin:0}h1{font-size:clamp(2.5rem,6.6vw,5.6rem);padding:clamp(2rem,6vw,5rem) 0}
-em{font-style:normal;color:#f3d27a}section{display:grid;grid-template-columns:1fr 1fr;gap:1.3rem}
-section a{position:relative;isolation:isolate;overflow:hidden;border-radius:26px;padding:clamp(1.3rem,3vw,2.4rem);background:#eff4df;color:#103e2b}
-section img{position:absolute;z-index:-1;right:0;top:0;width:41%;height:100%;object-fit:cover;object-position:center 10%;mask-image:linear-gradient(to right,transparent,#000 24%)}
-section a+a{color:white;background:linear-gradient(115deg,#231153,#462a98)}
-section a+a img{object-fit:contain;mask-image:none;right:2%;transform:rotate(9deg);border-radius:24%;height:auto;top:18%;width:38%}
-small{font-weight:750;letter-spacing:.13em;text-transform:uppercase;font-size:.73rem}
-h2{font-size:clamp(2.3rem,4vw,3.8rem);margin:.35em 0}p{width:58%;min-height:4.6em;margin:0 0 1.5rem}
-span{width:fit-content;background:#c1ed37;color:#12291e;border-radius:99px;padding:.7rem 1.15rem;font-weight:750}
-section a+a span{background:#ffdf49}b{font-size:1.3em;line-height:1}section a:hover b{transform:translateX(4px)}
-footer{margin-top:3rem;border:0;border-top:1px solid #ffffff24;color:#c5c4bf;font-size:.9rem}
-@media(max-width:850px){section{grid-template-columns:1fr}section a+a img{width:min(36%,185px);top:12%;right:4%}section img{object-position:center 9%}p{min-height:0}footer{margin-top:2rem}}
-@media(max-width:470px){header nav{display:none}section a{padding:1.25rem 1rem}p{font-size:.94rem}span{font-size:.9rem;padding:.65rem .9rem}section a+a img{top:25%}}
-</style></head>
-<body><header><a href="./"><img src="logo-e.png" alt="">Estudios HYS</a><nav><a href="https://apps.estudioshys.com/">Apps</a><a href="https://juegos.estudioshys.com/">Juegos</a></nav><a href="mailto:soporte@estudioshys.com">Contacto</a></header>
-<main><h1>Apps <em>y juegos</em></h1>
-<section aria-label="Catálogos de Estudios HYS">
-<a href="https://apps.estudioshys.com/"><img src="caminata.webp" alt=""><small>Estudios HYS</small><h2>Apps</h2><p>Todas nuestras apps para iPhone y Android.</p><span>Ver apps <b aria-hidden="true">→</b></span></a>
-<a href="https://juegos.estudioshys.com/"><img src="splat.png" alt=""><small>Estudios HYS</small><h2>Juegos</h2><p>Todos nuestros juegos para iPhone y Android.</p><span>Ver juegos <b aria-hidden="true">→</b></span></a>
-</section></main>
-<footer>© Estudios HYS <a href="mailto:soporte@estudioshys.com">soporte@estudioshys.com</a></footer></body></html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Estudios HYS · Apps y juegos para iPhone y Android</title>
+  <meta name="description" content="Estudios HYS crea aplicaciones y juegos para iPhone y Android. Descubre todas nuestras apps y juegos, y ponte en contacto con el estudio.">
+  <meta name="theme-color" content="#101113">
+  <link rel="canonical" href="https://estudioshys.com/">
+  <link rel="icon" type="image/png" href="logo-e.png">
+  <link rel="apple-touch-icon" href="apple-touch-icon.png">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="es_ES">
+  <meta property="og:site_name" content="Estudios HYS">
+  <meta property="og:title" content="Estudios HYS · Apps y juegos para iPhone y Android">
+  <meta property="og:description" content="Descubre todas las aplicaciones y los juegos de Estudios HYS para iPhone y Android.">
+  <meta property="og:url" content="https://estudioshys.com/">
+  <meta property="og:image" content="https://estudioshys.com/og-estudioshys.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Estudios HYS: aplicaciones y juegos para iPhone y Android">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Estudios HYS · Apps y juegos para iPhone y Android">
+  <meta name="twitter:description" content="Descubre todas las aplicaciones y los juegos de Estudios HYS para iPhone y Android.">
+  <meta name="twitter:image" content="https://estudioshys.com/og-estudioshys.jpg">
+  <meta name="twitter:image:alt" content="Estudios HYS: aplicaciones y juegos para iPhone y Android">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body id="inicio">
+  <a class="skip-link" href="#contenido">Saltar al contenido</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="./" aria-label="Estudios HYS, inicio">
+        <span class="logo"><img src="logo-e.png" width="1024" height="1024" alt=""></span>
+        <span>Estudios HYS</span>
+      </a>
+      <nav class="main-nav" aria-label="Navegación principal">
+        <a href="https://apps.estudioshys.com/">Apps</a>
+        <a href="https://juegos.estudioshys.com/">Juegos</a>
+        <a class="nav-contact" href="mailto:soporte@estudioshys.com">Contacto <svg class="nav-arrow" aria-hidden="true" viewBox="0 0 24 24"><path d="M7 17 17 7M7 7h10v10"/></svg></a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="contenido">
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="container hero-inner">
+        <div class="hero-copy">
+          <p class="eyebrow eyebrow-dark">Aplicaciones y juegos móviles</p>
+          <h1 id="hero-title">Apps <span>y juegos</span></h1>
+          <p class="hero-lead">Creamos aplicaciones y juegos para iPhone y Android. Descubre todos nuestros proyectos y encuentra tu próxima experiencia móvil.</p>
+          <div class="hero-actions">
+            <a class="button button-gold" href="https://apps.estudioshys.com/">Ver apps <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+            <a class="button button-ghost" href="https://juegos.estudioshys.com/">Ver juegos <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+          </div>
+          <div class="hero-platforms">
+            <svg aria-hidden="true" viewBox="0 0 24 24"><rect x="6" y="2.5" width="12" height="19" rx="2.5"/><path d="M10.5 18h3"/></svg>
+            <span>iPhone</span><span class="dot" aria-hidden="true"></span><span>Android</span>
+            <span class="platform-divider" aria-hidden="true"></span>
+            <a href="#sobre-el-estudio">Conoce el estudio <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M12 5v14M6 13l6 6 6-6"/></svg></a>
+          </div>
+        </div>
+
+        <div class="hero-visual" aria-hidden="true">
+          <div class="orbit orbit-1"></div>
+          <div class="orbit orbit-2"></div>
+          <div class="orbit orbit-3"></div>
+          <div class="showcase">
+            <div class="showcase-top"><span>ESTUDIOS HYS</span><span class="showcase-lines"></span></div>
+            <div class="showcase-logo"><img src="logo-e.png" width="1024" height="1024" alt=""></div>
+            <div class="showcase-bottom"><span>Aplicaciones</span><i></i><span>Juegos</span></div>
+          </div>
+          <div class="floating floating-app">
+            <img src="caminata.webp" width="193" height="403" alt="">
+            <div><span>Catálogo</span><strong>Apps</strong></div>
+          </div>
+          <div class="floating floating-game">
+            <img src="splat.webp" width="512" height="512" alt="">
+            <div><span>Catálogo</span><strong>Juegos</strong></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="catalog section" id="catalogos" aria-labelledby="catalog-title">
+      <div class="container">
+        <div class="section-heading">
+          <div>
+            <p class="eyebrow">Nuestro catálogo</p>
+            <h2 id="catalog-title">Todo lo que creamos,<br><span>en un mismo lugar.</span></h2>
+          </div>
+          <p class="section-intro">Explora nuestros dos catálogos y accede a la información de cada aplicación y de cada juego.</p>
+        </div>
+
+        <div class="catalog-grid">
+          <article class="feature feature-apps">
+            <div class="feature-visual apps-visual">
+              <div class="apps-ring apps-ring-1" aria-hidden="true"></div>
+              <div class="apps-ring apps-ring-2" aria-hidden="true"></div>
+              <img class="apps-image" src="caminata.webp" width="193" height="403" alt="Ilustración de una mujer caminando por un parque" loading="lazy">
+              <div class="visual-label" aria-hidden="true">
+                <span class="label-icon"><svg viewBox="0 0 24 24"><rect x="4" y="4" width="6.5" height="6.5" rx="1.8"/><rect x="13.5" y="4" width="6.5" height="6.5" rx="1.8"/><rect x="4" y="13.5" width="6.5" height="6.5" rx="1.8"/><rect x="13.5" y="13.5" width="6.5" height="6.5" rx="1.8"/></svg></span>
+                <span><strong>Aplicaciones</strong><small>iPhone y Android</small></span>
+              </div>
+            </div>
+            <div class="feature-body">
+              <p class="feature-kicker">01 <span aria-hidden="true">/</span> Aplicaciones</p>
+              <h3><a class="feature-link" href="https://apps.estudioshys.com/">Apps</a></h3>
+              <p class="feature-description">Todas nuestras apps para iPhone y Android.</p>
+              <div class="feature-action" aria-hidden="true"><span>Explorar aplicaciones</span><span class="round-arrow"><svg viewBox="0 0 24 24"><path d="M7 17 17 7M7 7h10v10"/></svg></span></div>
+            </div>
+          </article>
+
+          <article class="feature feature-games">
+            <div class="feature-visual games-visual">
+              <div class="games-ring games-ring-1" aria-hidden="true"></div>
+              <div class="games-ring games-ring-2" aria-hidden="true"></div>
+              <div class="game-back" aria-hidden="true"></div>
+              <img class="games-image" src="splat.webp" width="512" height="512" alt="Icono de Splat Dimension: una S rosa sobre una salpicadura amarilla" loading="lazy">
+              <div class="visual-label" aria-hidden="true">
+                <span class="label-icon"><svg viewBox="0 0 24 24"><path d="M7.5 7h9c2.7 0 4.1 2.1 4.7 5.4l.6 3.3c.5 2.5-2.1 3.9-3.8 2.2l-2.1-2.1H8.1L6 17.9c-1.7 1.7-4.3.3-3.8-2.2l.6-3.3C3.4 9.1 4.8 7 7.5 7Z"/><path d="M7.5 10v4M5.5 12h4M15.5 11h.01M18 13h.01"/></svg></span>
+                <span><strong>Juegos</strong><small>iPhone y Android</small></span>
+              </div>
+            </div>
+            <div class="feature-body">
+              <p class="feature-kicker">02 <span aria-hidden="true">/</span> Videojuegos</p>
+              <h3><a class="feature-link" href="https://juegos.estudioshys.com/">Juegos</a></h3>
+              <p class="feature-description">Todos nuestros juegos para iPhone y Android.</p>
+              <div class="feature-action" aria-hidden="true"><span>Explorar juegos</span><span class="round-arrow"><svg viewBox="0 0 24 24"><path d="M7 17 17 7M7 7h10v10"/></svg></span></div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="about section" id="sobre-el-estudio" aria-labelledby="about-title">
+      <div class="container about-grid">
+        <div class="about-copy">
+          <p class="eyebrow">El estudio</p>
+          <h2 id="about-title">Sobre el estudio</h2>
+        </div>
+        <div class="about-content">
+          <p class="about-lead">Estudios HYS es un estudio dedicado a la creación de aplicaciones y juegos para iPhone y Android.</p>
+          <p class="about-text">Esta es la web oficial del estudio. Aquí reunimos nuestros proyectos y ponemos a tu disposición la información, los documentos legales y el contacto de soporte de nuestras aplicaciones y juegos.</p>
+          <ul class="about-list">
+            <li>
+              <span class="about-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="6" y="2.5" width="12" height="19" rx="2.5"/><path d="M10.5 18h3"/></svg></span>
+              <h3>Para móvil</h3>
+              <p>Aplicaciones y juegos para dispositivos iPhone y Android.</p>
+            </li>
+            <li>
+              <span class="about-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="3.5" y="3.5" width="17" height="17" rx="4"/><path d="M3.5 9h17M9 9v11.5"/></svg></span>
+              <h3>Un lugar común</h3>
+              <p>Acceso directo a nuestros catálogos y a la información de cada proyecto.</p>
+            </li>
+            <li>
+              <span class="about-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M20.5 11.5a8.5 8.5 0 0 1-8.5 8.5 9.6 9.6 0 0 1-4-.9L3.5 20.5l1.4-4.5a8.5 8.5 0 1 1 15.6-4.5Z"/><path d="M8.5 11.5h7"/></svg></span>
+              <h3>Contacto directo</h3>
+              <p>Un correo para consultas, sugerencias y soporte de nuestros productos.</p>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section class="contact-section" id="contacto" aria-labelledby="contact-title">
+      <div class="container">
+        <div class="contact">
+          <div class="contact-decoration" aria-hidden="true"></div>
+          <div class="contact-copy">
+            <p class="eyebrow">Contacto y soporte</p>
+            <h2 id="contact-title">¿Hablamos?</h2>
+            <p>Si tienes una consulta, una sugerencia o necesitas ayuda con alguna de nuestras aplicaciones o juegos, escríbenos.</p>
+          </div>
+          <div class="contact-actions">
+            <a class="button button-dark" href="mailto:soporte@estudioshys.com">
+              <svg aria-hidden="true" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2.5"/><path d="m4 7 8 6 8-6"/></svg>
+              Escribir al estudio
+            </a>
+            <a class="contact-email" href="mailto:soporte@estudioshys.com">soporte@estudioshys.com</a>
+            <p>Si necesitas soporte, indícanos el nombre de la aplicación o del juego y el modelo de tu dispositivo.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-top">
+        <div class="footer-brand">
+          <a class="brand" href="./" aria-label="Estudios HYS, inicio">
+            <span class="logo"><img src="logo-e.png" width="1024" height="1024" alt="" loading="lazy"></span>
+            <span>Estudios HYS</span>
+          </a>
+          <p>Aplicaciones y juegos para iPhone y Android.</p>
+        </div>
+        <nav class="footer-col" aria-label="Catálogos">
+          <h2>Catálogos</h2>
+          <a href="https://apps.estudioshys.com/">Apps</a>
+          <a href="https://juegos.estudioshys.com/">Juegos</a>
+        </nav>
+        <nav class="footer-col footer-contact" aria-label="Contacto">
+          <h2>Contacto</h2>
+          <a href="mailto:soporte@estudioshys.com">soporte@estudioshys.com</a>
+          <a href="#sobre-el-estudio">Sobre el estudio</a>
+        </nav>
+        <nav class="footer-col" aria-label="Información legal">
+          <h2>Información legal</h2>
+          <a href="https://apps.estudioshys.com/en-marcha/aviso-legal.html">Aviso legal</a>
+          <a href="https://apps.estudioshys.com/en-marcha/privacidad.html">Privacidad</a>
+        </nav>
+      </div>
+      <div class="footer-bottom">
+        <p>© 2027 Estudios HYS. Todos los derechos reservados.</p>
+        <a href="#inicio">Volver arriba <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M12 19V5M6 11l6-6 6 6"/></svg></a>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>
